@@ -1,9 +1,16 @@
 {
-  "fetched_at": "2026-12-22T21:13:59.789Z",
+  "fetched_at": "2026-12-23T04:43:27.657Z",
   "fetched_by": "scripts/update-data.mjs (FRED fredgraph.csv)",
   "changed": [
     "SP500",
-    "BAMLH0A0HYM2"
+    "NASDAQ100",
+    "DGS10",
+    "DFII10",
+    "DGS6MO",
+    "DGS1",
+    "DGS2",
+    "DFF",
+    "BAA10Y"
   ],
   "failed": [],
   "note": "data/raw/*.csv 는 FRED 공개 CSV 스냅샷입니다."
