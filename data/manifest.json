@@ -1,10 +1,8 @@
 {
-  "fetched_at": "2026-12-24T15:24:04.637Z",
+  "fetched_at": "2026-12-24T21:00:03.884Z",
   "fetched_by": "scripts/update-data.mjs (FRED fredgraph.csv)",
   "changed": [
-    "VIXCLS",
-    "ICSA",
-    "CCSA"
+    "BAMLH0A0HYM2"
   ],
   "failed": [],
   "note": "data/raw/*.csv 는 FRED 공개 CSV 스냅샷입니다."
